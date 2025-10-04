@@ -1,0 +1,306 @@
+/* General Background and Styling */
+.stApp {
+    background-color: #f4f4f9;  /* Soft light background */
+    font-family: 'Cairo', sans-serif !important;
+    color: #2C3E50;
+}
+
+/* Title Styling */
+.stTitle {
+    text-align: center;
+    font-size: 36px;
+    color: #FF5F00;  /* Orange */
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Subheader Styling */
+.stSubheader {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2d3e50;
+    text-align: center;
+    background-color: #FFFBF1;  /* Soft background */
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    font-family: 'Cairo', sans-serif !important;
+}
+
+/* Button Styling */
+button[kind="primary"] {
+    background: #FF5F00;
+    color: white !important;
+    border-radius: 12px;
+    font-weight: bold;
+    padding: 14px 28px;
+    border: none;
+    transition: background-color 0.3s, transform 0.2s;
+    font-size: 16px;
+    width: 100%;
+    text-align: center;
+    cursor: pointer;
+}
+
+button[kind="primary"]:hover {
+    background: #FF7F32;
+    transform: scale(1.05);
+}
+
+/* Metric (KPI) display */
+.stMetric {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 12px;
+    margin: 20px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Table Styling */
+.stTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.stTable th {
+    background-color: #FF5F00;
+    color: white;
+    font-weight: bold;
+    padding: 12px;
+    text-align: left;
+    border-radius: 10px 10px 0 0;
+}
+
+.stTable td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+/* Alerts (Error, Info, Warning) */
+.stAlert {
+    border-radius: 12px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.stAlert[data-baseweb="alert"][kind="info"] {
+    background: #EAF2F8;
+    color: #154360;
+}
+
+.stAlert[data-baseweb="alert"][kind="warning"] {
+    background: #FEF5E7;
+    color: #7D6608;
+}
+
+.stAlert[data-baseweb="alert"][kind="error"] {
+    background: #FDEDEC;
+    color: #78281F;
+}
+
+/* Analysis Section Styling */
+.analysis-section {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    margin-top: 20px;
+}
+
+.analysis-section h3 {
+    color: #FF5F00;
+    margin-bottom: 15px;
+}
+
+.analysis-section p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.analysis-section ul {
+    list-style-type: none;
+    padding-left: 20px;
+}
+
+.analysis-section ul li {
+    font-size: 16px;
+    color: #2C3E50;
+}
+
+/* Styling Download Button */
+.stDownloadButton {
+    background-color: #FF5F00;
+    color: white;
+    font-weight: bold;
+    padding: 14px 28px;
+    border-radius: 12px;
+    border: none;
+    width: 100%;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+.stDownloadButton:hover {
+    background-color: #FF7F32;
+}
+
+/* SelectBox Styling */
+.stSelectbox, .stMultiselect {
+    background-color: #FFF6E6;
+    border: 1px solid #FF5F00;
+    border-radius: 10px;
+    padding: 10px;
+    width: 100%;
+    font-size: 16px;
+    color: #2C3E50;
+}
+
+/* Input Styling */
+.stNumberInput, .stTextInput {
+    background-color: #FFF6E6;
+    border: 1px solid #FF5F00;
+    border-radius: 10px;
+    padding: 10px;
+    width: 100%;
+    font-size: 16px;
+    color: #2C3E50;
+}
+
+/* Sections Styling (Inside Tabs) */
+.stTabContent {
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Responsive Design for Mobile View */
+@media (max-width: 768px) {
+    .stTitle {
+        font-size: 28px;
+    }
+
+    .stSubheader {
+        font-size: 20px;
+    }
+
+    .analysis-section {
+        padding: 15px;
+    }
+
+    .stDownloadButton, .stButton {
+        font-size: 14px;
+        padding: 12px 20px;
+    }
+}
+
+
+
+
+/* General Background and Styling */
+.stApp {
+    background-color: #ddd;
+    font-family: 'Cairo', sans-serif !important;
+    color: #2C3E50;
+}
+
+/* Tabs Styling */
+.stTab {
+    background-color: red;
+    padding: 12px 25px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    color: #2C3E50;
+    transition: all 0.3s ease;
+}
+
+.stTab:hover {
+    background-color: #FF5F00;
+    color: #fff;
+}
+
+.stTab.stSelected {
+    background-color: #FF5F00;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+.st-emotion-cache-ne3lcw p {
+  word-break: break-word;
+  margin: 0px;
+  background:#FF5F00;
+  padding: 15px 20px;
+  color: #fff;
+  border-radius: 30px;
+  font-size:20px;
+  font-weight: bold;
+}
+
+
+
+
+/* style  title */
+.st-emotion-cache-r44huj h1 {
+  font-size: 2.75rem;
+  font-weight: 700;
+  padding: 1.25rem 0px 1rem;
+  text-align: center;
+  color: #154360;
+}
+
+
+
+
+
+.st-ar {
+    padding: 20px 0;
+  overflow-y: hidden;
+  background-color: #2C3E50;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 10px;
+}
+/* صندوق مخصص لعرض المنافسين */
+.competitors-box {
+    border: 2px solid #FF5E00;     /* برتقالي نفس الهوية */
+    background-color: #fdfdfd;     /* خلفية فاتحة */
+    padding: 15px 20px;           /* مسافات داخلية */
+    border-radius: 12px;           /* حواف ناعمة */
+    margin: 15px 0;               /* مسافة فوق وتحت */
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08); /* ظل خفيف */
+}
+
+/* العنوان داخل الصندوق */
+.competitors-box h4 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #FF5E00;   /* لون برتقالي */
+    font-weight: bold;
+}
+
+/* العناصر (المنافسين) */
+.competitors-box ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.competitors-box ul li {
+    margin-bottom: 6px;
+    font-size: 15px;
+}
